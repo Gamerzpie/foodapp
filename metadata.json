@@ -1,0 +1,5 @@
+{
+  "name": "Sameer Zaman store",
+  "description": "A comprehensive multi-panel e-commerce platform simulating user, vendor, admin, and delivery roles, inspired by platforms like 6valley. It features role-based dashboards, product management, order processing, and user administration within a modern, responsive interface.",
+  "requestFramePermissions": []
+}
